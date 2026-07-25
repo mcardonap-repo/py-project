@@ -1,2 +1,2 @@
 # py-project
-Carpeta de proyectos de python
+Carpeta de proyectos de python para estudiantes principiantes
